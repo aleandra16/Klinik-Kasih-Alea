@@ -78,5 +78,5 @@ Basis data terdiri dari **7 tabel utama** yang saling berelasi (*One-to-Many*):
 
 1. **Clone repository ini:**
    ```bash
-   git clone [https://github.com/username-kamu/nama-repo-klinik.git](https://github.com/username-kamu/nama-repo-klinik.git)
-   cd nama-repo-klinik
+   git clone (https://github.com/aleandra16/Klinik-Kasih-Alea)
+   cd Klinik-Kasih-Alea
